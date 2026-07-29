@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ember &amp; Oak — Modern Luxury Steakhouse</title>
+  <meta name="description" content="Ember & Oak is a modern luxury steakhouse offering fire-driven fine dining, an award-winning wine list, and an unforgettable atmosphere in the heart of the city." />
+  <meta name="keywords" content="luxury steakhouse, fine dining, fire cooking, tasting menu, wine pairing, private dining" />
+  <meta name="author" content="Ember & Oak" />
+
+  <!-- Open Graph / social preview -->
+  <meta property="og:title" content="Ember & Oak — Modern Luxury Steakhouse" />
+  <meta property="og:description" content="Fire, smoke and oak. A modern steakhouse for the senses." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=80" />
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%94%A5%3C/text%3E%3C/svg%3E" />
+
+  <!-- Preconnect for faster font loading -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ==================================================================
+       PRELOADER — brief cinematic fade before the hero reveals itself
+       ================================================================== -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <span class="preloader-mark">E&amp;O</span>
+    <span class="preloader-line"></span>
+  </div>
+
+  <!-- Skip link for keyboard / screen-reader users -->
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- ==================================================================
+       HEADER / NAVIGATION
+       ================================================================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Ember & Oak — Home">
+        <span class="brand-mark">E&amp;O</span>
+        <span class="brand-name">Ember <em>&amp;</em> Oak</span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#menu" class="nav-link">Menu</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#reservations" class="nav-link">Reservations</a></li>
+          <li><a href="#gallery" class="nav-link">Gallery</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#reservations" class="btn btn-gold btn-small">Reserve Table</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ==================================================================
+         HERO
+         ================================================================== -->
+    <section class="hero" id="home">
+      <div class="hero-media">
+        <img
+          src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1920&q=80"
+          alt="Dimly lit, elegant steakhouse dining room with warm ember-toned lighting"
+          class="hero-img"
+        />
+        <div class="hero-overlay"></div>
+        <div class="hero-embers" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span><span></span>
+        </div>
+      </div>
+
+      <div class="container hero-content">
+        <p class="eyebrow reveal">Modern Luxury Steakhouse &mdash; Est. 2011</p>
+        <h1 class="hero-title reveal">
+          Where <span class="text-gold">Fire</span> Meets<br />
+          Fine Dining
+        </h1>
+        <p class="hero-sub reveal">
+          Ember &amp; Oak is an ode to open-flame cookery &mdash; dry-aged steaks, live-fire
+          seafood and a cellar of rare vintages, served in a room built for unforgettable evenings.
+        </p>
+        <div class="hero-cta reveal">
+          <a href="#reservations" class="btn btn-gold">Reserve Table</a>
+          <a href="#menu" class="btn btn-outline">Explore Menu</a>
+        </div>
+      </div>
+
+      <a href="#story" class="scroll-indicator" aria-label="Scroll to explore">
+        <span class="scroll-mouse"><span class="scroll-dot"></span></span>
+        <span class="scroll-text">Scroll</span>
+      </a>
+    </section>
+
+    <!-- ==================================================================
+         ACCOLADES TICKER — subtle agency-style polish
+         ================================================================== -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>Michelin Guide Selected</span><span aria-hidden="true">&#10022;</span>
+        <span>World's 50 Best — Longlist</span><span aria-hidden="true">&#10022;</span>
+        <span>Condé Nast Traveler — Editor's Pick</span><span aria-hidden="true">&#10022;</span>
+        <span>James Beard Nominee</span><span aria-hidden="true">&#10022;</span>
+        <span>Wine Spectator — Best of Award</span><span aria-hidden="true">&#10022;</span>
+        <span>Michelin Guide Selected</span><span aria-hidden="true">&#10022;</span>
+        <span>World's 50 Best — Longlist</span><span aria-hidden="true">&#10022;</span>
+        <span>Condé Nast Traveler — Editor's Pick</span><span aria-hidden="true">&#10022;</span>
+        <span>James Beard Nominee</span><span aria-hidden="true">&#10022;</span>
+        <span>Wine Spectator — Best of Award</span><span aria-hidden="true">&#10022;</span>
+      </div>
+    </div>
+
+    <!-- ==================================================================
+         STATS
+         ================================================================== -->
+    <section class="stats" aria-label="Restaurant statistics">
+      <div class="container stats-grid">
+        <div class="stat-item reveal">
+          <span class="stat-number" data-count="13">0</span>
+          <span class="stat-suffix">+</span>
+          <p>Years of Experience</p>
+        </div>
+        <div class="stat-item reveal">
+          <span class="stat-number" data-count="48000">0</span>
+          <span class="stat-suffix">+</span>
+          <p>Happy Guests</p>
+        </div>
+        <div class="stat-item reveal">
+          <span class="stat-number" data-count="17">0</span>
+          <span class="stat-suffix"></span>
+          <p>Culinary Awards</p>
+        </div>
+        <div class="stat-item reveal">
+          <span class="stat-number" data-count="8">0</span>
+          <span class="stat-suffix"></span>
+          <p>Signature Dishes</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         STORY
+         ================================================================== -->
+    <section class="story" id="story">
+      <div class="container story-grid">
+        <div class="story-media reveal">
+          <img
+            src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1000&q=80"
+            alt="Chef tending an open flame grill in the Ember & Oak kitchen"
+            loading="lazy"
+          />
+          <div class="story-media-frame" aria-hidden="true"></div>
+        </div>
+        <div class="story-copy reveal">
+          <p class="eyebrow">Our Story</p>
+          <h2>A Love Letter <br />to the Open Flame</h2>
+          <p>
+            Ember &amp; Oak began with a single question: what if the oldest way of cooking
+            could feel entirely new? In 2011, our founders built a restaurant around a
+            custom oak-fired hearth &mdash; no gas, no shortcuts, just fire, smoke and time.
+          </p>
+          <p>
+            Every dish that leaves our kitchen carries that same philosophy: exceptional
+            ingredients, sourced with care, treated with restraint, and finished with
+            live flame. It is a discipline that shaped a room, a team, and a decade of
+            evenings we're proud to have hosted.
+          </p>
+          <a href="#experience" class="text-link">Discover the Experience &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         MENU
+         ================================================================== -->
+    <section class="menu-section" id="menu">
+      <div class="container">
+        <div class="section-heading center reveal">
+          <p class="eyebrow">Tasting Selection</p>
+          <h2>Our Signature Menu</h2>
+          <p class="section-sub">
+            Eight dishes that define Ember &amp; Oak &mdash; each one built around fire,
+            patience and produce at its peak.
+          </p>
+        </div>
+
+        <div class="menu-toolbar reveal">
+          <div class="search-box">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="M21 21l-4.3-4.3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            <input type="search" id="menuSearch" placeholder="Search dishes — e.g. tomahawk, scallop..." aria-label="Search the menu" />
+          </div>
+          <div class="menu-filters" id="menuFilters" role="tablist" aria-label="Filter menu by category">
+            <button class="filter-chip active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button class="filter-chip" data-filter="fire" role="tab" aria-selected="false">From the Fire</button>
+            <button class="filter-chip" data-filter="sea" role="tab" aria-selected="false">From the Sea</button>
+            <button class="filter-chip" data-filter="table" role="tab" aria-selected="false">From the Table</button>
+          </div>
+        </div>
+
+        <p class="menu-empty-state" id="menuEmptyState" hidden>No dishes match your search — try another word.</p>
+
+        <div class="menu-grid" id="menuGrid">
+
+          <article class="dish-card reveal" data-category="fire" data-name="dry-aged tomahawk ribeye">
+            <div class="dish-media">
+              <span class="dish-index">01</span>
+              <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=700&q=80" alt="Dry-aged tomahawk ribeye, seared and rested" loading="lazy" />
+            </div>
+            <div class="dish-body">
+              <div class="dish-title-row">
+                <h3>Dry-Aged Tomahawk Ribeye</h3>
+                <span class="dish-price">$96</span>
+              </div>
+              <p>45-day dry-aged, oak-fired, bone marrow butter, Maldon salt.</p>
+            </div>
+          </article>
+
+          <article class="dish-card reveal" data-category="sea" data-name="charred scallops citrus beurre blanc">
+            <div class="dish-media">
+              <span class="dish-index">02</span>
+              <img src="https://images.unsplash.com/photo-1559847844-5315695dadae?auto=format&fit=crop&w=700&q=80" alt="Charred scallops with citrus beurre blanc" loading="lazy" />
+            </div>
+            <div class="dish-body">
+              <div class="dish-title-row">
+                <h3>Charred Scallops</h3>
+                <span class="dish-price">$42</span>
+              </div>
+              <p>Hokkaido scallop, citrus beurre blanc, finger lime, sea fennel.</p>
+            </div>
+          </article>
+
+          <article class="dish-card reveal" data-category="fire" data-name="wagyu picanha smoked chimichurri">
+            <div class="dish-media">
+              <span class="dish-index">03</span>
+              <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=700&q=80" alt="Wagyu picanha with smoked chimichurri" loading="lazy" />
+            </div>
+            <div class="dish-body">
+              <div class="dish-title-row">
+                <h3>Wagyu Picanha</h3>
+                <span class="dish-price">$88</span>
+              </div>
+              <p>Australian wagyu, smoked chimichurri, confit garlic, flame salt.</p>
+            </div>
+          </article>
+
+          <article class="dish-card reveal" data-category="table" data-name="heirloom beet tartare oak smoke">
+            <div class="dish-media">
+              <span class="dish-index">04</span>
+              <img src="https://images.unsplash.com/photo-1432139555190-58524dae6a55?auto=format&fit=crop&w=700&q=80" alt="Heirloom beet tartare with oak smoke" loading="lazy" />
+            </div>
+            <div class="dish-body">
+              <div class="dish-title-row">
+                <h3>Heirloom Beet Tartare</h3>
+                <span class="dish-price">$28</span>
+              </div>
+              <p>Oak-smoked beets, whipped goat curd, candied walnut, rye crisp.</p>
+            </div>
+          </article>
+
+          <article class="dish-card reveal" data-category="sea" data-name="live fire lobster brown butter">
+            <div class="dish-media">
+              <span class="dish-index">05</span>
+              <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=700&q=80" alt="Live-fire lobster with brown butter" loading="lazy" />
+            </div>
+            <div class="dish-body">
+              <div class="dish-title-row">
+                <h3>Live-Fire Lobster</h3>
+                <span class="dish-price">$68</span>
+              </div>
+              <p>Whole Nova Scotia lobster, brown butter, tarragon, hearth embers.</p>
+            </div>
+          </article>
+
+          <article class="dish-card reveal" data-category="fire" data-name="oak roasted bone marrow toast">
+            <div class="dish-media">
+              <span class="dish-index">06</span>
+              <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=700&q=80" alt="Oak-roasted bone marrow with toast" loading="lazy" />
+            </div>
+            <div class="dish-body">
+              <div class="dish-title-row">
+                <h3>Oak-Roasted Bone Marrow</h3>
+                <span class="dish-price">$32</span>
+              </div>
+              <p>Roasted marrow bone, herb gremolata, charred sourdough.</p>
+            </div>
+          </article>
+
+          <article class="dish-card reveal" data-category="table" data-name="smoked wild mushroom risotto">
+            <div class="dish-media">
+              <span class="dish-index">07</span>
+              <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=700&q=80" alt="Smoked wild mushroom risotto" loading="lazy" />
+            </div>
+            <div class="dish-body">
+              <div class="dish-title-row">
+                <h3>Smoked Wild Mushroom Risotto</h3>
+                <span class="dish-price">$36</span>
+              </div>
+              <p>Carnaroli rice, smoked porcini, aged parmesan, black truffle.</p>
+            </div>
+          </article>
+
+          <article class="dish-card reveal" data-category="table" data-name="dark chocolate ember tart">
+            <div class="dish-media">
+              <span class="dish-index">08</span>
+              <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=700&q=80" alt="Dark chocolate ember tart dessert" loading="lazy" />
+            </div>
+            <div class="dish-body">
+              <div class="dish-title-row">
+                <h3>Dark Chocolate Ember Tart</h3>
+                <span class="dish-price">$22</span>
+              </div>
+              <p>64% single-origin chocolate, smoked salt caramel, gold leaf.</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         EXPERIENCE / CHEF
+         ================================================================== -->
+    <section class="chef" id="experience">
+      <div class="container chef-grid">
+        <div class="chef-media reveal">
+          <img
+            src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=900&q=80"
+            alt="Executive Chef Adrian Moreau in the Ember & Oak kitchen"
+            loading="lazy"
+          />
+          <div class="chef-badge">
+            <span>13</span>
+            <small>Years Leading<br />the Kitchen</small>
+          </div>
+        </div>
+        <div class="chef-copy reveal">
+          <p class="eyebrow">The Experience</p>
+          <h2>Executive Chef <br /><span class="text-gold">Adrian Moreau</span></h2>
+          <p class="chef-quote">
+            &ldquo;Fire doesn't forgive hesitation. Every cut, every plate, every guest
+            deserves that same discipline.&rdquo;
+          </p>
+          <p>
+            Trained in Lyon and shaped by a decade across Michelin-starred kitchens,
+            Chef Moreau built Ember &amp; Oak's menu around a single hearth and an
+            uncompromising respect for ingredients. His tasting menu changes with the
+            seasons, but his philosophy never does: less noise, more fire.
+          </p>
+          <ul class="chef-facts">
+            <li><strong>Training</strong><span>Institut Paul Bocuse, Lyon</span></li>
+            <li><strong>Specialty</strong><span>Live-fire &amp; dry-aging technique</span></li>
+            <li><strong>Philosophy</strong><span>Ingredient first, flame always</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         GALLERY (masonry + lightbox)
+         ================================================================== -->
+    <section class="gallery" id="gallery">
+      <div class="container">
+        <div class="section-heading center reveal">
+          <p class="eyebrow">Gallery</p>
+          <h2>Moments at Ember &amp; Oak</h2>
+        </div>
+
+        <div class="masonry" id="masonryGrid">
+          <button class="masonry-item reveal" data-full="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1600&q=80" aria-label="View larger image of seared steak plate">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=600&q=80" alt="Seared steak plated with garnish" loading="lazy" />
+          </button>
+          <button class="masonry-item tall reveal" data-full="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?auto=format&fit=crop&w=1600&q=80" aria-label="View larger image of dining room interior">
+            <img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?auto=format&fit=crop&w=600&q=80" alt="Warm, intimate dining room interior" loading="lazy" />
+          </button>
+          <button class="masonry-item reveal" data-full="https://images.unsplash.com/photo-1541542684-4a936543a2be?auto=format&fit=crop&w=1600&q=80" aria-label="View larger image of set dining table">
+            <img src="https://images.unsplash.com/photo-1541542684-4a936543a2be?auto=format&fit=crop&w=600&q=80" alt="Elegantly set dining table with candlelight" loading="lazy" />
+          </button>
+          <button class="masonry-item wide reveal" data-full="https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?auto=format&fit=crop&w=1600&q=80" aria-label="View larger image of restaurant ambiance">
+            <img src="https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?auto=format&fit=crop&w=600&q=80" alt="Restaurant ambiance with warm lighting" loading="lazy" />
+          </button>
+          <button class="masonry-item reveal" data-full="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?auto=format&fit=crop&w=1600&q=80" aria-label="View larger image of gourmet plated dish">
+            <img src="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?auto=format&fit=crop&w=600&q=80" alt="Gourmet plated dish close-up" loading="lazy" />
+          </button>
+          <button class="masonry-item tall reveal" data-full="https://images.unsplash.com/photo-1590846406792-0adc7f938f1d?auto=format&fit=crop&w=1600&q=80" aria-label="View larger image of grilled steak on the flame">
+            <img src="https://images.unsplash.com/photo-1590846406792-0adc7f938f1d?auto=format&fit=crop&w=600&q=80" alt="Steak grilling over open flame" loading="lazy" />
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Close preview">&times;</button>
+      <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous image">&#10094;</button>
+      <img src="" alt="" id="lightboxImg" />
+      <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next image">&#10095;</button>
+    </div>
+
+    <!-- ==================================================================
+         TESTIMONIALS
+         ================================================================== -->
+    <section class="testimonials" aria-label="Guest testimonials">
+      <div class="container">
+        <div class="section-heading center reveal">
+          <p class="eyebrow">Guest Words</p>
+          <h2>Loved by Our Guests</h2>
+        </div>
+
+        <div class="testimonial-carousel reveal">
+          <div class="testimonial-track" id="testimonialTrack">
+            <figure class="testimonial-card">
+              <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <blockquote>&ldquo;Best steak I've had outside of Buenos Aires. The tomahawk is theatre &mdash; the flavor backs it up completely.&rdquo;</blockquote>
+              <figcaption>— Daniel R., Food Critic</figcaption>
+            </figure>
+            <figure class="testimonial-card">
+              <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <blockquote>&ldquo;An anniversary dinner we'll talk about for years. The room, the service, the wine pairing &mdash; flawless.&rdquo;</blockquote>
+              <figcaption>— Sophia &amp; Mark L.</figcaption>
+            </figure>
+            <figure class="testimonial-card">
+              <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <blockquote>&ldquo;Chef Moreau's bone marrow toast alone is worth the reservation. Every course felt intentional.&rdquo;</blockquote>
+              <figcaption>— Priya K., Local Guide</figcaption>
+            </figure>
+            <figure class="testimonial-card">
+              <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <blockquote>&ldquo;Hosted a private dinner for twelve. The team handled everything with quiet, genuine hospitality.&rdquo;</blockquote>
+              <figcaption>— James T., Corporate Events</figcaption>
+            </figure>
+          </div>
+
+          <div class="testimonial-controls">
+            <button id="testimonialPrev" aria-label="Previous testimonial">&#10094;</button>
+            <div class="testimonial-dots" id="testimonialDots"></div>
+            <button id="testimonialNext" aria-label="Next testimonial">&#10095;</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         RESERVATIONS
+         ================================================================== -->
+    <section class="reservations" id="reservations">
+      <div class="container reservations-grid">
+        <div class="reservations-copy reveal">
+          <p class="eyebrow">Reservations</p>
+          <h2>Reserve Your <br />Table Tonight</h2>
+          <p>
+            Whether it's an intimate dinner or a private celebration, our team will
+            tailor every detail. Reservations are recommended two weeks in advance
+            for weekend seating.
+          </p>
+          <ul class="hours-list">
+            <li><span>Mon &mdash; Thu</span><span>17:30 &mdash; 22:30</span></li>
+            <li><span>Fri &mdash; Sat</span><span>17:30 &mdash; 23:30</span></li>
+            <li><span>Sunday</span><span>17:00 &mdash; 21:30</span></li>
+          </ul>
+        </div>
+
+        <form class="reservation-form reveal" id="reservationForm" novalidate>
+          <div class="form-group">
+            <label for="resName">Full Name</label>
+            <input type="text" id="resName" name="name" placeholder="Your full name" required />
+            <span class="form-error" id="err-resName"></span>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="resPhone">Phone Number</label>
+              <input type="tel" id="resPhone" name="phone" placeholder="+1 (555) 000-0000" required />
+              <span class="form-error" id="err-resPhone"></span>
+            </div>
+            <div class="form-group">
+              <label for="resGuests">Guests</label>
+              <select id="resGuests" name="guests" required>
+                <option value="">Select</option>
+                <option>1 Guest</option>
+                <option>2 Guests</option>
+                <option>3 Guests</option>
+                <option>4 Guests</option>
+                <option>5 Guests</option>
+                <option>6+ Guests</option>
+              </select>
+              <span class="form-error" id="err-resGuests"></span>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="resDate">Date</label>
+              <input type="date" id="resDate" name="date" required />
+              <span class="form-error" id="err-resDate"></span>
+            </div>
+            <div class="form-group">
+              <label for="resTime">Time</label>
+              <input type="time" id="resTime" name="time" required />
+              <span class="form-error" id="err-resTime"></span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="resNote">Special Request <small>(optional)</small></label>
+            <textarea id="resNote" name="note" rows="3" placeholder="Allergies, celebrations, seating preference..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-gold btn-block">Confirm Reservation</button>
+          <p class="form-success" id="formSuccess" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         FAQ
+         ================================================================== -->
+    <section class="faq" aria-label="Frequently asked questions">
+      <div class="container faq-inner">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Good to Know</p>
+          <h2>Frequently Asked Questions</h2>
+        </div>
+
+        <div class="accordion reveal" id="accordion">
+          <div class="accordion-item">
+            <button class="accordion-header" aria-expanded="false">
+              <span>Do you accommodate dietary restrictions?</span>
+              <span class="accordion-icon">+</span>
+            </button>
+            <div class="accordion-panel">
+              <p>Yes. Please note any allergies or dietary needs in your reservation, and our kitchen will prepare a tailored menu for you.</p>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-header" aria-expanded="false">
+              <span>Is there a dress code?</span>
+              <span class="accordion-icon">+</span>
+            </button>
+            <div class="accordion-panel">
+              <p>We suggest smart elegant attire. Jackets aren't required but are always welcome for the full experience.</p>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-header" aria-expanded="false">
+              <span>Do you offer private dining?</span>
+              <span class="accordion-icon">+</span>
+            </button>
+            <div class="accordion-panel">
+              <p>Our private oak room seats up to 16 guests and includes a dedicated tasting menu and sommelier pairing on request.</p>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-header" aria-expanded="false">
+              <span>What is your cancellation policy?</span>
+              <span class="accordion-icon">+</span>
+            </button>
+            <div class="accordion-panel">
+              <p>We kindly ask for 24 hours' notice for cancellations or changes to parties of six or more.</p>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-header" aria-expanded="false">
+              <span>Is parking available?</span>
+              <span class="accordion-icon">+</span>
+            </button>
+            <div class="accordion-panel">
+              <p>Complimentary valet parking is available for all guests from 17:00 until closing.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================================================================
+       FOOTER / CONTACT
+       ================================================================== -->
+  <footer class="site-footer" id="contact">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand">
+          <span class="brand-mark">E&amp;O</span>
+          <span class="brand-name">Ember <em>&amp;</em> Oak</span>
+        </a>
+        <p>Modern luxury steakhouse. Fire, smoke and oak &mdash; served nightly.</p>
+        <div class="social-icons">
+          <a href="#" aria-label="Instagram" class="social-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg>
+          </a>
+          <a href="#" aria-label="Facebook" class="social-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M14 9h3V6h-3c-1.7 0-3 1.3-3 3v2H9v3h2v6h3v-6h3l1-3h-4v-2c0-.6.4-1 1-1z" fill="currentColor"/></svg>
+          </a>
+          <a href="#" aria-label="TikTok" class="social-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M15 3v10.5a3.5 3.5 0 1 1-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M15 3c.4 2.2 2.1 3.8 4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </a>
+          <a href="#" aria-label="WhatsApp" class="social-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.6-1.2A9 9 0 1 0 12 3z" stroke="currentColor" stroke-width="2"/><path d="M8.5 8.5c0 4 3 7 7 7l1-2-2.5-1-1 1c-1.3-.6-2.5-1.7-3-3l1-1-1-2.5z" fill="currentColor"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#reservations">Reservations</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Working Hours</h4>
+        <ul class="footer-hours">
+          <li><span>Mon &mdash; Thu</span><span>17:30–22:30</span></li>
+          <li><span>Fri &mdash; Sat</span><span>17:30–23:30</span></li>
+          <li><span>Sunday</span><span>17:00–21:30</span></li>
+        </ul>
+      </div>
+
+      <div class="footer-col footer-map">
+        <h4>Find Us</h4>
+        <div class="map-embed">
+          <iframe
+            title="Ember & Oak location on Google Maps"
+            src="https://maps.google.com/maps?q=fine%20dining%20restaurant%20new%20york&t=&z=13&ie=UTF8&iwloc=&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+        <p class="footer-address">128 Hearth Avenue, New York, NY</p>
+      </div>
+
+      <div class="footer-col footer-newsletter">
+        <h4>Newsletter</h4>
+        <p>Seasonal menus, private events and rare vintage releases.</p>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" placeholder="Your email address" required aria-label="Email address" />
+          <button type="submit" aria-label="Subscribe">&rarr;</button>
+        </form>
+        <p class="form-success" id="newsletterSuccess" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; <span id="year"></span> Ember &amp; Oak. All rights reserved.</p>
+        <p>Crafted with fire &amp; care.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">&uarr;</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
